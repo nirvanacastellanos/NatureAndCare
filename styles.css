@@ -1,0 +1,361 @@
+/* ------------------------------
+   RESET GENERAL
+--------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: #fff8f3;
+    color: #4a3f35;
+    line-height: 1.6;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+.header {
+    text-align: center;
+    padding: 40px 20px 30px;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #7a6e62;
+    font-size: 15px;
+}
+
+/* ------------------------------
+   NAVBAR STICKY
+--------------------------------*/
+.nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    padding: 12px 0;
+    z-index: 9999;
+    transition: 0.3s ease;
+    border-bottom: 1px solid #eee;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #6b5e52;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.nav a:hover {
+    color: #a9745b;
+}
+
+/* Cuando hace scroll */
+.nav.shrink {
+    padding: 6px 0;
+    background: #fffdfb;
+    border-bottom: 1px solid #e0d6cc;
+}
+
+/* ------------------------------
+   SECCIONES
+--------------------------------*/
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #3d312a;
+}
+
+/* ------------------------------
+   DESTACADOS
+--------------------------------*/
+.destacados {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.destacard {
+    display: flex;
+    gap: 18px;
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    width: 95%;
+    max-width: 650px;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.destacard:hover {
+    transform: translateY(-5px);
+}
+
+.destacard img {
+    width: 120px;
+    height: 120px;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.destacard .info h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.precio-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #e2b295;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* ------------------------------
+   BOTÓN
+--------------------------------*/
+.btn {
+    display: inline-block;
+    background: #a9745b;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #8d5f49;
+}
+
+/* ------------------------------
+   PRODUCTOS
+--------------------------------*/
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.producto {
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-6px);
+}
+
+.producto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.producto h3 {
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+.precio {
+    font-size: 16px;
+    margin: 8px 0;
+    font-weight: bold;
+    color: #a9745b;
+}
+
+/* ------------------------------
+   TESTIMONIOS
+--------------------------------*/
+.testimonios {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.testimonio {
+    background: #fff;
+    padding: 18px;
+    border-radius: 14px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.08);
+}
+
+.stars {
+    font-size: 20px;
+    color: #e7a86f;
+    margin-bottom: 4px;
+}
+
+/* ------------------------------
+   BENEFICIOS
+--------------------------------*/
+.beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.beneficio h4 {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.beneficio p {
+    font-size: 12px;
+}
+
+/* ------------------------------
+   CONTACTO
+--------------------------------*/
+#contacto img {
+    width: 42px;
+    margin: 0 8px;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+footer {
+    background: #3d312a;
+    color: #fff;
+    padding: 22px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ------------------------------
+   WHATSAPP FLOAT
+--------------------------------*/
+.whatsapp-float {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25D366;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 28px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.3s;
+}
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* ------------------------------
+   ANIMACIONES
+--------------------------------*/
+.fade-up {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+.delay-1 { animation-delay: .2s; }
+.delay-2 { animation-delay: .4s; }
+.delay-3 { animation-delay: .6s; }
+.delay-4 { animation-delay: .8s; }
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#inicio{ 
+    scroll-margin-top: 350px;
+}
+
+#contacto a {
+    text-decoration: none; /* quita la rayita */
+}
+
+#contacto p {
+    display: flex;        /* coloca los iconos juntos */
+    gap: 10px;            /* separa un poco para que se vean bien */
+    justify-content: center; 
+}
+
+#porque-elegirnos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.card p {
+    margin: 0;
+    color: #555;
+}
+
